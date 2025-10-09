@@ -1,0 +1,17 @@
+{
+  "name": "postgres-connector-customers",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "tasks.max": "1",
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "cdc_user",
+    "database.password": "cdc_password",
+    "database.dbname": "cdc_db",
+    "topic.prefix": "cdc_customer_events",
+    "plugin.name": "pgoutput",
+    "publication.name": "customer_pub",
+    "table.include.list": "public.customers",
+    "slot.name": "debezium_slot"
+  }
+}

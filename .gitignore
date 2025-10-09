@@ -1,0 +1,34 @@
+# ----------------------------------------
+# VIRTUAL ENVIRONMENT
+# ----------------------------------------
+# Ignore the Python virtual environment folder
+venv/
+.venv/
+env/
+__pycache__/
+
+# ----------------------------------------
+# DBT ARTIFACTS
+# ----------------------------------------
+# dbt creates the 'target' directory during every run
+target/
+dbt_packages/
+logs/
+
+# ----------------------------------------
+# SENSITIVE FILES
+# ----------------------------------------
+# Never commit your local profiles file
+~/.dbt/profiles.yml
+
+# ----------------------------------------
+# OPERATING SYSTEM & EDITOR FILES
+# ----------------------------------------
+.DS_Store
+.vscode/
+
+# ----------------------------------------
+# CONTAINER FILES
+# ----------------------------------------
+# Docker volumes often create temporary data or lock files
+# Ignore any unnecessary data files created during runtime
