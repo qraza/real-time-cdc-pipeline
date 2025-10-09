@@ -1,1 +1,1 @@
-# real-time-cdc-pipeline
+# postgres-cdc-clickhouse
